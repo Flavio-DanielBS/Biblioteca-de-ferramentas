@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+input{
+    ::placeholder{
+        color: #999;
+    }
+}
+
+p{
+    padding: 10px;
+    margin: auto;    
+    width: 80%;
+    text-align: center;
+} 
+
+label{
+    display: block;
+    margin: 10px 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header{
+    
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    width: 80%;
+    justify-content: center;
+    margin: 10px auto;
+}
+
+section{
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    width: 80%;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+input {
+    padding: 8px;
+    width: 220px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
