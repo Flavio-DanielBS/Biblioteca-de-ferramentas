@@ -12,6 +12,7 @@ function pesquisar() {
     for (let i = 0; i < ferramentas.length; i++) {
         if (ferramentas[i].includes(termo)) {
             resultado.innerHTML += `<p>${ferramentas[i]}</p>`;
+            resultado.style.border = "3px solid black";
         }
     }
 }
